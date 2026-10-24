@@ -1,0 +1,17 @@
+{
+  "name": "dsh-seed-sandbox",
+  "version": "0.1.0",
+  "description": "Run code in Seed10000's isolated Docker sandbox via MCP — Python / Node / Bash / Go / Rust / Java, zero dependency single-file Node server",
+  "type": "module",
+  "main": "mcp-server.js",
+  "bin": { "dsh-seed-sandbox": "./mcp-server.js" },
+  "engines": { "node": ">=18" },
+  "files": ["mcp-server.js", "README.md"],
+  "keywords": [
+    "dsh", "dsh-plugin", "deepseek-harness", "seed10000",
+    "model-context-protocol", "mcp-server",
+    "code-execution", "sandbox", "docker", "zero-setup", "ai-coding"
+  ],
+  "author": "zhulianxing",
+  "license": "MIT"
+}
